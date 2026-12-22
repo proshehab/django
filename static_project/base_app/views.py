@@ -4,3 +4,6 @@ from django.shortcuts import render
 
 def HomeView(request):
     return render(request, 'layouts/app.html')
+
+def AboutView(request):
+    return render(request, 'layouts/about.html')
