@@ -6,4 +6,4 @@ def HomeView(request):
     return render(request, 'layouts/base.html')
 
 def AboutView(request):
-    return render(request, 'layouts/about.html')
+    return render(request, 'about.html')

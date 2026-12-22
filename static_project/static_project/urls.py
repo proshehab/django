@@ -18,11 +18,12 @@ from django.contrib import admin
 from django.urls import path
 from django.conf import settings
 from django.conf.urls.static import static
-from base_app.views import HomeView
+from base_app.views import AboutView, HomeView
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', HomeView, name='home'),
+    path('about', AboutView, name='about'),
 ]
 
 if settings.DEBUG:
